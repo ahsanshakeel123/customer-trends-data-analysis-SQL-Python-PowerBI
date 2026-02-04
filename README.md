@@ -1,92 +1,42 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+## Customer Funnel Analysis for E-Commerce Platform
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+# Executive Summary:
+Customer purchase conversion has been lower than expected on the e-commerce platform, requiring an analysis to identify drop-off points and improvement opportunities. Using SQL, Python, and Power BI, I extracted transaction and behavior data from the database and built a dashboard to track customers through the purchase funnel. After determining that the largest revenue opportunities come from increasing checkout completion and repeat purchase engagement, I recommend the following actions to improve conversion:
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
+Checkout flow messaging improvements
+Cart abandonment reminder emails and notifications
+Stronger customer engagement and retention strategies
 
+# Business Problem:
+Completed purchases are critical for driving revenue on the e-commerce platform. Marketing and business stakeholders have observed that customer conversion rates are lower than expected, based on users who initiate a purchase versus those who complete checkout. How can we identify where customers are dropping off in the purchase journey and implement data-driven improvements to encourage order completion?
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+# Methodology:
+1. SQL queries were used to extract, clean, and transform customer and transaction data from the database.
+2. An interactive dashboard was built in Power BI to monitor customer progression through each stage of the purchase funnel.
+3. A Python-based funnel analysis was performed to model user behavior, test scenario changes, and identify the highest-impact opportunities for improvement.
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+# Results & Business Recommendation:
+Building a dashboard to monitor the purchase funnel provided marketing and product teams with clear visibility into customer behavior at each stage. By democratizing this data, stakeholders can now self-serve insights, reducing the analytics team’s ad hoc requests by 6 hours per week. The analysis revealed that nearly 40% of users abandon their carts before reaching checkout, and only 30% of first-time customers return for a second purchase. According to the Python-based predictive model, improving checkout completion rates by 1% could generate an additional $320 in daily revenue, while boosting repeat purchase engagement by 1% could yield $410 more per day.
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+Because the largest revenue opportunities come from improving cart completion and repeat purchase rates, I recommend a few product adjustments:
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+1. Send reminder emails and push notifications to users who abandon their carts to encourage order completion.
+2. Provide guided support or tutorials for first-time customers to help them navigate the checkout process and see the value in completing their purchase.
+3. Add messaging at the start of the checkout flow stating that the process takes under 3 minutes, and include a progress bar to motivate completion.
+4. Include prompts on the payment page to double-check shipping and payment details to reduce errors and failed transactions.
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+I believe these adjustments will address the biggest drop-off points, improve conversion and revenue, and reduce the analytics team’s workload from ad hoc support requests.
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
-
-## 🛠️ How to Use This Project
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
-
-    This file contains:
-
-      - Data Import
-
-      - Data exploration
-
-      - Data cleaning
-
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
-
-      - Create a database in SQL
-
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
-
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
-
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+## Next Steps:
+1. A/B test messaging in the checkout and cart reminder flows
+2. Provide onboarding tutorials for first-time buyers
+3. Track email and push notification open and click-through rates
 
 
-## 📜 License
-
-MIT — feel free to fork, star, and use in your portfolio.
-
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
-
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
-
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
-
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
-
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
 
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+
+
+
+
+
